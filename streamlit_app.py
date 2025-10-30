@@ -3,7 +3,7 @@ Climate Guardian AI - Streamlit Web Application
 SDG 13: Climate Action - CO2 Emissions Calculator
 """
 
-import streamlit as st
+import streamlit_app as st
 import numpy as np
 import pandas as pd
 import plotly.graph_objects as go
